@@ -6,7 +6,7 @@
 
     <groupId>org.treblereel.gwt.jakarta</groupId>
     <artifactId>bom</artifactId>
-    <version>0.7</version>
+    <version>0.8</version>
     <packaging>pom</packaging>
 
     <name>GWT/J2CL compatible Jakarta Specs BOM</name>
@@ -81,7 +81,7 @@
             <dependency>
                 <groupId>org.treblereel.gwt.jakarta</groupId>
                 <artifactId>cdi</artifactId>
-                <version>0.7</version>
+                <version>0.8</version>
             </dependency>
             <dependency>
                 <groupId>org.treblereel.gwt.jakarta</groupId>
@@ -92,6 +92,11 @@
                 <groupId>org.treblereel.gwt.jakarta</groupId>
                 <artifactId>jsonb</artifactId>
                 <version>0.7</version>
+            </dependency>
+            <dependency>
+                <groupId>org.treblereel.gwt.jakarta</groupId>
+                <artifactId>interceptors</artifactId>
+                <version>0.8</version>
             </dependency>
         </dependencies>
     </dependencyManagement>
@@ -146,7 +151,7 @@
                         <version>0.9.0</version>
                         <extensions>true</extensions>
                         <configuration>
-                            <publishingServerId>sonatype</publishingServerId>
+                            <publishingServerId>central</publishingServerId>
                         </configuration>
                     </plugin>                    
                 </plugins>
