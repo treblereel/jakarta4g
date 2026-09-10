@@ -103,6 +103,11 @@
                 <artifactId>jax-rs</artifactId>
                 <version>0.8</version>
             </dependency>
+            <dependency>
+                <groupId>org.treblereel.gwt.jakarta</groupId>
+                <artifactId>jakarta4g-validation-api</artifactId>
+                <version>0.8</version>
+            </dependency>                 
         </dependencies>
     </dependencyManagement>
 
